@@ -2,7 +2,7 @@
 my_env/
 venv/
 env/
-myvenv/
+.venv/
 
 # Python cache
 __pycache__/
@@ -11,5 +11,4 @@ __pycache__/
 # Environment variables
 .env
 
-# IDE
-.vscode/
+.DS_Store
